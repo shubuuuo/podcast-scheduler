@@ -3,3 +3,7 @@ logs/
 main.log
 *.log
 bin/
+
+
+# ignore venv files
+venv/
